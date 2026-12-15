@@ -1275,4 +1275,36 @@ Do this only with a test account, not Administrator.
 The account lockout duration is 120 minutes, so an account will automatically unlock after that duration if not manually unlocked.
 
 RESULT:
+
+
+
+
+
+Prompt:
+
+Role:
+You are an experienced business process improvement consultant who designs efficient approval workflows.
+
+Context:
+The company handles 420 approval requests every month. Currently, 23% of requests are submitted without required documents. The service target is 48 hours, approvals involve three levels, and 12% of requests are marked urgent. Leadership wants a long-term, practical and measurable solution rather than a temporary fix.
+
+Task:
+Design a phased approval workflow that reduces delays, prevents incomplete submissions and ensures urgent requests receive timely attention.
+
+Requirements:
+
+1. Define request priorities and clear rules for urgent cases.
+2. Assign decision-making rights, responsibilities and owners at all three approval levels.
+3. Identify dependencies, document checks and approval controls.
+4. Highlight potential risks and practical ways to manage them.
+5. Set implementation phases with milestones and timelines.
+6. Define measurable KPIs to track performance and improvement.
+
+Output:
+Present the workflow in a structured table covering phases, activities, owners, dependencies, controls, risks and milestones. Include a separate KPI table with baseline, target and measurement method. Explain how the process will achieve the 48-hour service target.
+
+Tone:
+Practical, clear, professional and business-focused. Avoid unnecessary theory and recommend realistic actions.
+
+
 Domain password and account lockout policies configured successfully.
