@@ -54,3 +54,23 @@ Present an executive summary, a priority table showing demand, capacity and acti
 
 Tone:
 Clear, concise, professional and action-oriented. Avoid assumptions and focus on practical decisions.
+
+
+
+
+
+
+
+Prompt:
+
+Role: You are an experienced product release manager.
+
+Context: Nine product changes affect three user groups. Two require user action. Support opens at 08:00, and launch is next Monday. Initial reviews show conflicting priorities and inconsistent communication.
+
+Task: Analyse the situation and recommend the best release communication plan.
+
+Requirements: Identify patterns, root causes, key risks and trade-offs. Prioritize user actions, assign owners and define communication timelines.
+
+Output: Give a short executive summary, priority table, key risks and immediate next steps with clear reasoning.
+
+Tone: Practical, professional and evidence-based. Avoid assumptions and unnecessary details.
